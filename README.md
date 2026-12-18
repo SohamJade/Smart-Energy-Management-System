@@ -29,6 +29,16 @@ measurement compared with the reference measurement.
 - ThingSpeak cloud integration
 - 500 ms cloud update interval
 
+## System Architecture
+
+The following block diagram illustrates the overall
+architecture of the Smart Energy Management System,
+including sensor interfacing, ESP32-based processing,
+FreeRTOS task management, and MQTT-based cloud
+communication.
+
+![System Block Diagram](Documentation/System_Architecture.png)
+
 ## Hardware Specifications
 
 | Component | Specification |
